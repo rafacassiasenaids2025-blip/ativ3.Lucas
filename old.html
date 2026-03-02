@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h2>Abertura de Chamado</h2>
+            <label> Nome Completo:</label>
+            <input  type="text" id="input-nome" placeholder="Digite seu nome">
+            <button onclick="gerarTicket()">Gerar Ticket</button>
+        </section>
+
+        <section id="ticket-resultado" style="display:none;">
+            <h3>Ticket gerado</h3>
+            <p>Cliente <stong id="out-nome"></stong></p>
+            <p>Data de Abertura: <time id="out-data"></time></p>
+            <p>Prazo de Resposta: <mark id="out-prazo"></mark></p>
+
+        </section>
+
+    </main>
+    <script src="/javasrcipt/script.js"></script>
+</body>
+</html>

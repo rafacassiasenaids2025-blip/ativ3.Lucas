@@ -1,0 +1,78 @@
+/* Configurações Gerais */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    padding: 40px 20px; 
+    line-height: 1.6; 
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Container Principal */
+main { 
+    max-width: 500px; 
+    margin: auto; 
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #007bff;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Formulário */
+label {
+    display: block; 
+    margin-top: 15px; 
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+input, select, button { 
+    width: 100%; 
+    padding: 10px; 
+    margin-top: 5px; 
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Garante que o padding não quebre a largura */
+}
+
+/* Botão */
+button { 
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    font-weight: bold;
+    cursor: pointer; 
+    margin-top: 20px; 
+    transition: background 0.3s ease;
+}
+
+button:hover { 
+    background-color: #0056b3; 
+}
+
+/* Seção de Resultado (Ticket) */
+#ticket-resultado {
+    margin-top: 30px; 
+    padding: 20px; 
+    border: 2px dashed #007bff; 
+    border-radius: 8px; 
+    background-color: #e7f3ff;
+}
+
+#ticket-resultado h3 {
+    margin-top: 0;
+    color: #0056b3;
+    border-bottom: 1px solid #b3d7ff;
+    padding-bottom: 10px;
+}
+
+mark {
+    background-color: #ffeb3b;
+    padding: 2px 5px;
+    font-weight: bold;
+}
